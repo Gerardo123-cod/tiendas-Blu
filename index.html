@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tiendas BLU</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    header{
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.7)),
+      url("1000185561.jpg");
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero{
+      max-width:700px;
+    }
+
+    .hero h1{
+      font-size:70px;
+      color:#38bdf8;
+      margin-bottom:20px;
+      text-shadow:0 0 20px #38bdf8;
+    }
+
+    .hero p{
+      font-size:22px;
+      margin-bottom:30px;
+      color:#e2e8f0;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#38bdf8;
+      color:#000;
+      text-decoration:none;
+      border-radius:40px;
+      font-weight:bold;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      background:white;
+      transform:scale(1.05);
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .titulo{
+      text-align:center;
+      font-size:40px;
+      margin-bottom:50px;
+      color:#38bdf8;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:30px;
+      border-radius:20px;
+      transition:.3s;
+      box-shadow:0 0 15px rgba(0,0,0,.4);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      background:#334155;
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#38bdf8;
+      font-size:24px;
+    }
+
+    .ubicacion{
+      text-align:center;
+      background:#111827;
+      border-radius:20px;
+      padding:40px;
+    }
+
+    .ubicacion p{
+      font-size:20px;
+      margin-top:15px;
+      color:#cbd5e1;
+    }
+
+    footer{
+      background:#020617;
+      text-align:center;
+      padding:30px;
+      color:#94a3b8;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:50px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="hero">
+      <h1>TIENDAS BLU</h1>
+      <p>
+        Calidad, atención y los mejores productos cerca de ti.
+      </p>
+
+      <a href="#info" class="btn">Conocer más</a>
+    </div>
+  </header>
+
+  <section id="info">
+    <h2 class="titulo">¿Por qué elegirnos?</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Excelente Servicio</h3>
+        <p>
+          Atención rápida y amable para todos nuestros clientes.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Buenos Precios</h3>
+        <p>
+          Productos de calidad a precios accesibles.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Ubicación Fácil</h3>
+        <p>
+          Nos encontramos en una zona accesible y cómoda.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="ubicacion">
+      <h2 class="titulo">Ubicación</h2>
+
+      <p>
+        Loreto 2, 98560 Gral. Enrique Estrada, Zacatecas
+      </p>
+
+      <br>
+
+      <a 
+      class="btn" 
+      href="https://maps.google.com" 
+      target="_blank">
+      Ver en Google Maps
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Tiendas BLU - Todos los derechos reservados
+  </footer>
+
+</body>
+</html>
